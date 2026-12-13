@@ -10,8 +10,9 @@ LINE = (
 
 
 def main() -> None:
-    # Gate: one line, 1-160 characters.
-    assert "\n" not in LINE and 1 <= len(LINE) <= 160
+    # Gate: one line, 1-160 characters (this line is 145).
+    assert "\n" not in LINE, "entry must be a single line"
+    assert 1 <= len(LINE) <= 160, f"entry is {len(LINE)} characters"
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(LINE)
