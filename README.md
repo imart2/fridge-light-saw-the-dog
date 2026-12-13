@@ -4,17 +4,18 @@
 [![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/imart2/fridge-light-saw-the-dog/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 [![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/imart2/fridge-light-saw-the-dog/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d)
 
-One line from the fridge light at 3 a.m.: a twin eats his brother's
-cheesecake, mumbling "we share DNA", and at breakfast Mum blames the
-wrong twin — again.
+The fridge light watched all night and kept the receipt: at 3 a.m. one
+twin ate his brother's cheesecake, excused himself with shared DNA,
+and by breakfast Mum had blamed the wrong twin, as usual.
 
-## Run it
+## How to run
 
 ```sh
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt`.
+That writes the single line, all 126 characters of it, to
+`/output/entry.txt` for the judges.
 
 ---
 
