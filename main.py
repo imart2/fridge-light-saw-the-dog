@@ -3,14 +3,14 @@
 import os
 
 LINE = (
-    "I saw him at 3 a.m. eating the dog's boiled chicken, "
-    "mumbling 'protein is protein'; at breakfast the dog gets "
-    "blamed for stealing its own dinner."
+    "I lit a twin eating his brother's cheesecake at 3 a.m., "
+    "mumbling 'we share DNA'; Mum blames the wrong twin at "
+    "breakfast—again."
 )
 
 
 def main() -> None:
-    # Gate: one line, 1-160 characters (this line is 145).
+    # Gate: one line, 1-160 characters (this line is 126).
     assert "\n" not in LINE, "entry must be a single line"
     assert 1 <= len(LINE) <= 160, f"entry is {len(LINE)} characters"
     os.makedirs("/output", exist_ok=True)
